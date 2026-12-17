@@ -1,0 +1,4 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Магазин</title>
+<style>body{font:16px Arial;max-width:900px;margin:40px auto;padding:0 16px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:9px;text-align:left}nav a{margin-right:16px}.errorlist{color:#b00}</style></head>
+<body><nav><a href="{% url 'product_list' %}">Товары</a><a href="{% url 'product_add' %}">Добавить товар</a><a href="/admin/">Админка</a></nav><hr>
+{% block content %}{% endblock %}</body></html>

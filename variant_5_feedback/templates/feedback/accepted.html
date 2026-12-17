@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<h1>Обращение принято</h1>
+<p>Спасибо! Введённые данные:</p><dl>
+<dt>Имя</dt><dd>{{ data.name }}</dd><dt>Электронная почта</dt><dd>{{ data.email }}</dd>
+<dt>Тема</dt><dd>{{ data.subject }}</dd><dt>Сообщение</dt><dd>{{ data.message }}</dd></dl>
+<a href="{% url 'feedback' %}">Вернуться к форме</a>{% endblock %}

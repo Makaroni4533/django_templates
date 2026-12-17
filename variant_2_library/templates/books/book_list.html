@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<h1>{{ page_title }}</h1>
+{% if books %}<table><tr><th>Название</th><th>Автор</th><th>Год</th></tr>
+{% for book in books %}<tr><td>{{ book.title }}</td><td>{{ book.author }}</td><td>{{ book.publication_year }}</td></tr>{% endfor %}</table>
+{% else %}<p>Книги не найдены.</p>{% endif %}{% endblock %}
